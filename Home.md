@@ -10,6 +10,5 @@
 ## Linux 
 ## Windows 
 ## Cyber Websites
-## Dictionary 
 ## Career
 
