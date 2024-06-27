@@ -4,4 +4,9 @@
 > 
 > _Various material and notes from my classwork can be found in this repo. The copying of this material is highly discouraged as academic dishonesty will be met will be met with repercussions._ 
 
-## Links
+## Sys Admin  
+## Networking
+## Web Security 
+## Linux 
+## Windows 
+## Career
